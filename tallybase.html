@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tallybase: Snipe-IT IT Asset Management | ARN Global Technologies</title>
+<meta name="description" content="Tallybase: your own secure Snipe-IT IT asset management server on AWS, ready about a minute after launch.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/logo-mark.svg" alt="" width="38" height="38"><b>ARN Global</b><span>Technologies</span></a>
+    <nav class="menu">
+      <a href="index.html#products" aria-current="page">Products</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#faq">FAQ</a>
+      <a class="cta" href="support.html">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero p-hero">
+    <div class="wrap">
+      <div>
+        <span class="kicker">IT asset management</span>
+        <h1>Tallybase, <strong>Snipe-IT ready in a minute.</strong></h1>
+        <p>Your own Snipe-IT server in your own AWS account. Know which laptops, phones, monitors and software licenses your company owns, who has them and when they need attention, without a per-seat SaaS bill and without a day of server setup.</p>
+        <div class="row">
+          <a class="btn btn-pink" href="#setup">How to set it up <svg class="ico"><use href="assets/icons.svg#i-arrow"/></svg></a>
+          <a class="btn btn-line" href="support.html">Contact us</a>
+        </div>
+        <p class="soon" style="color:#b9c8dc;margin-top:18px">Coming soon to AWS Marketplace</p>
+      </div>
+      <div class="stage" aria-hidden="true">
+        <div class="win">
+          <div class="win-bar"><i></i><i></i><i></i><u>assets.your-company.com</u></div>
+          <div class="as-head"><b>Assets</b><span>+ New asset</span></div>
+          <div class="as-kpi">
+            <div><b>248</b>Assets</div>
+            <div><b>186</b>Checked out</div>
+            <div><b>7</b>Licenses due</div>
+          </div>
+          <table class="as-table">
+            <tr><td>MacBook Pro 14"</td><td>A. Moreno</td><td><span class="tag t-out">Checked out</span></td></tr>
+            <tr><td>Dell U2723QE</td><td>Storage</td><td><span class="tag t-in">Ready</span></td></tr>
+            <tr><td>iPhone 15</td><td>J. Chen</td><td><span class="tag t-out">Checked out</span></td></tr>
+            <tr><td>ThinkPad T14</td><td>Repair</td><td><span class="tag t-due">Warranty ends soon</span></td></tr>
+            <tr><td>Adobe CC seat</td><td>Design team</td><td><span class="tag t-due">Renews in 9 days</span></td></tr>
+          </table>
+        </div>
+        <p class="sample">Illustration of the Snipe-IT dashboard with sample data.</p>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap two">
+      <div>
+        <h3>What it is for</h3>
+        <p>As a company grows, spreadsheets stop working for equipment. Devices go missing, licenses expire unnoticed and nobody knows what a leaving employee still has. Snipe-IT is a popular open-source system for exactly this problem, but installing and securing it yourself takes time and Linux experience.</p>
+        <p>Tallybase does that work for you. Launch the server and Snipe-IT is ready about a minute later, with its own admin login, unique secrets, firewall and backups already in place.</p>
+      </div>
+      <div>
+        <h3>Who it is for</h3>
+        <ul class="who">
+          <li><svg class="ico"><use href="assets/icons.svg#i-check"/></svg>IT teams and managed service providers tracking hardware and software</li>
+          <li><svg class="ico"><use href="assets/icons.svg#i-check"/></svg>Growing companies replacing equipment spreadsheets</li>
+          <li><svg class="ico"><use href="assets/icons.svg#i-check"/></svg>Schools, offices and labs that lend out devices and accessories</li>
+          <li><svg class="ico"><use href="assets/icons.svg#i-check"/></svg>Organizations that want asset data in their own AWS account, not a SaaS</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="mist">
+    <div class="wrap">
+      <div class="head">
+        <h2>Features</h2>
+        <p>The full Snipe-IT application, on a server built to run it safely.</p>
+      </div>
+      <div class="grid3">
+        <div class="tile"><svg class="ico"><use href="assets/icons.svg#i-box"/></svg><h3>Track every asset</h3><p>Laptops, monitors, phones, software licenses, accessories, consumables and components, each with its full history.</p></div>
+        <div class="tile"><svg class="ico"><use href="assets/icons.svg#i-swap"/></svg><h3>Check-in and check-out</h3><p>Assign equipment to people, locations or other assets and see at a glance who has what.</p></div>
+        <div class="tile"><svg class="ico"><use href="assets/icons.svg#i-bell"/></svg><h3>Alerts and reports</h3><p>A built-in scheduler runs Snipe-IT's alerts for expiring licenses and warranties, and its reports.</p></div>
+        <div class="tile"><svg class="ico"><use href="assets/icons.svg#i-lock"/></svg><h3>No public setup wizard</h3><p>Snipe-IT's web installer normally lets the first visitor create the admin. Tallybase creates the admin on first boot instead.</p></div>
+        <div class="tile"><svg class="ico"><use href="assets/icons.svg#i-key"/></svg><h3>Unique secrets per server</h3><p>Database password, application key, API signing keys and admin password are generated on each server's first boot.</p></div>
+        <div class="tile"><svg class="ico"><use href="assets/icons.svg#i-shield"/></svg><h3>Free HTTPS, one command</h3><p><code>sudo setup-https</code> checks your DNS, installs a Let's Encrypt certificate and renews it automatically.</p></div>
+        <div class="tile"><svg class="ico"><use href="assets/icons.svg#i-backup"/></svg><h3>Nightly backups</h3><p>Database, uploaded files and keys are backed up nightly and kept 7 days. Run <code>sudo snipeit-backup</code> any time.</p></div>
+        <div class="tile"><svg class="ico"><use href="assets/icons.svg#i-shield"/></svg><h3>Hardened server</h3><p>UFW firewall, Fail2ban, SSH key login only, IMDSv2 and automatic operating system security updates.</p></div>
+        <div class="tile"><svg class="ico"><use href="assets/icons.svg#i-clock"/></svg><h3>Stop and start freely</h3><p>When the public IP changes after a restart, Snipe-IT follows the new address automatically.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="setup" class="deep">
+    <div class="wrap">
+      <div class="head">
+        <h2>How to set it up</h2>
+        <p>Your first login takes a few minutes.</p>
+      </div>
+      <ol class="steps">
+        <li><div><b>Subscribe and launch</b><span>Subscribe on AWS Marketplace and launch the instance. Allow SSH (22), HTTP (80) and HTTPS (443) in the security group.</span></div></li>
+        <li><div><b>Read your login</b><span>Wait 1–2 minutes, connect over SSH as <code>admin</code> and run <code>cat ~/snipeit-credentials.txt</code>.</span></div></li>
+        <li><div><b>Sign in</b><span>Open the server's IP address in your browser and sign in as <code>admin</code> with the password from the file.</span></div></li>
+        <li><div><b>Secure your account</b><span>Change the admin password and email, set your company name and time zone, then delete the credentials file.</span></div></li>
+        <li><div><b>Add your assets</b><span>Create categories, locations and people, then add assets by hand or import them from a CSV file.</span></div></li>
+        <li><div><b>Optional: your own domain</b><span>Attach an Elastic IP, point a DNS record to it and run <code>sudo setup-https assets.example.com you@example.com</code>.</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head"><h2>What is installed</h2></div>
+      <div class="chips">
+        <span>Snipe-IT</span><span>Debian 13</span><span>nginx</span><span>PHP 8.4</span><span>MariaDB</span><span>Certbot</span><span>UFW</span><span>Fail2ban</span>
+      </div>
+      <p class="fine">Tallybase contains open-source software. Snipe-IT is distributed under the GNU Affero General Public License v3, and its source code is available at <a href="https://github.com/grokability/snipe-it">github.com/grokability/snipe-it</a>. Tallybase is not affiliated with or endorsed by Grokability, Inc. Snipe-IT is a trademark of Grokability, Inc.</p>
+    </div>
+  </section>
+
+  <section class="deep">
+    <div class="wrap cta-band">
+      <div>
+        <h2>Questions about Tallybase?</h2>
+        <p>Email support is included. We reply within one business day.</p>
+      </div>
+      <div>
+        <a class="btn btn-pink" href="mailto:support@arnglobaltechnologies.com"><svg class="ico"><use href="assets/icons.svg#i-mail"/></svg> Email support</a>
+        <span class="mailtext">support@arnglobaltechnologies.com</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/logo-mark.svg" alt="" width="38" height="38"><b>ARN Global</b><span>Technologies</span></a>
+        <p>Secure, ready-to-run business software for AWS Marketplace.</p>
+      </div>
+      <div><h4>Products</h4><ul><li><a href="buildbloom.html">BuildBloom</a></li><li><a href="tallybase.html">Tallybase</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="support.html">Support</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="mailto:support@arnglobaltechnologies.com">support@arnglobaltechnologies.com</a></li><li>Wyoming, United States</li></ul></div>
+    </div>
+    <div class="legal"><span>&copy; <span class="yr">2026</span> ARN Global Technologies LLC, a Wyoming limited liability company.</span><span>AWS and AWS Marketplace are trademarks of Amazon.com, Inc.</span></div>
+  </div>
+</footer>
+<script>{ for (const e of document.querySelectorAll('.yr')) e.textContent = new Date().getFullYear(); }</script>
+</body>
+</html>
